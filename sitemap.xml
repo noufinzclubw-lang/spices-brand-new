@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ==================================================================
+       PRIMARY HOMEPAGE & MULTILINGUAL HREFLANG
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://www.yourdomain.com/" />
+    <xhtml:link rel="alternate" hreflang="hi-in" href="https://www.yourdomain.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yourdomain.com/" />
+
+    <!-- Google Image Sitemap Metadata -->
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc>
+      <image:title>Kerala 8mm Bold Green Cardamom (Elaichi) - Farm Sourced Jumbo Pods</image:title>
+      <image:caption>Estate-graded 8mm green cardamom pods harvested from Idukki, Kerala. Loaded with 8.4% volatile essential oils.</image:caption>
+      <image:geo_location>Idukki, Kerala, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc>
+      <image:title>Tellicherry Bold Black Pepper (Kali Mirch) TGSEB</image:title>
+      <image:caption>Sun-dried Tellicherry Garbled Extra Bold black pepper berries with 6.2% high piperine warmth.</image:caption>
+      <image:geo_location>Wayanad, Kerala, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc>
+      <image:title>Ancient Unpolished Millets (Bajra, Jowar, Ragi, Sama)</image:title>
+      <image:caption>Stone-cleaned unpolished ancient grains for healthy rotis, khichdi, and festive fasting meals.</image:caption>
+      <image:geo_location>Rajasthan, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc>
+      <image:title>5-in-1 Daily Super Seeds Mix (Flax, Chia, Pumpkin, Sunflower, Sesame)</image:title>
+      <image:caption>Raw and lightly dry-roasted super seed blend rich in plant Omega-3, zinc, and dietary fiber.</image:caption>
+      <image:geo_location>India</image:geo_location>
+    </image:image>
+  </url>
+
+  <!-- ==================================================================
+       PRODUCT COLLECTION SECTION
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#products</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ==================================================================
+       INDIVIDUAL FEATURED PRODUCT DEEP-LINKS
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#product-elaichi</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Kerala Green Cardamom 8mm (Elaichi)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/#product-kali-mirch</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Tellicherry Bold Black Pepper (Kali Mirch)</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/#product-millets</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Ancient Millets - Unpolished Bajra and Ragi</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/#product-seeds</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>5-in-1 Daily Super Seeds Mix Pack</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/#product-royal-box</loc>
+    <lastmod>2026-11-24T14:35:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.yourdomain.com/images/royal-chest.jpg</image:loc>
+      <image:title>The Royal North India Spice Chest - Luxury Gift Hamper</image:title>
+      <image:caption>Handcrafted gift presentation featuring 8mm Kerala Elaichi, Tellicherry Kali Mirch, Royal Saffron, and Ceylon Cinnamon.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ==================================================================
+       8MM JUMBO QUALITY COMPARATOR & SOURCING PROOF
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#difference</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- ==================================================================
+       REGIONAL NORTH INDIA DELIVERY NETWORK
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#delivery</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+      <image:title>Kerala Spice Plantation - Direct Sourcing Route</image:title>
+    </image:image>
+  </url>
+
+  <!-- ==================================================================
+       HERITAGE NORTH INDIAN CULINARY RECIPES
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#recipes</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+      <image:title>Purani Dilli Royal Kadak Elaichi Chai Recipe</image:title>
+    </image:image>
+  </url>
+
+  <!-- ==================================================================
+       CUSTOMER FAQ & STORAGE GUIDELINES
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#faq</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+
+  <!-- ==================================================================
+       WHATSAPP COMMERCE & CONTACT
+       ================================================================== -->
+  <url>
+    <loc>https://www.yourdomain.com/#contact</loc>
+    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+
+</urlset>

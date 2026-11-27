@@ -1,0 +1,55 @@
+# ==============================================================================
+# ROBOTS.TXT FOR ARYA & MALABAR HERITAGE SPICES
+# Domain: https://www.yourdomain.com/
+# Direct Sourcing from Kerala | Express Delivery across North India
+# ==============================================================================
+
+User-agent: *
+Allow: /
+Allow: /styles.css
+Allow: /app.js
+Allow: /sitemap.xml
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.webp$
+Allow: /*.svg$
+
+# Disallow shopping cart, checkout sessions, and internal parameters
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /admin/
+Disallow: /*?s=
+Disallow: /*?search=
+Disallow: /*?filter=
+Disallow: /*?sort=
+Disallow: /*?session_id=
+Disallow: /*?preview=
+
+# Prevent crawling of draft scripts or temp files
+Disallow: /*.bak$
+Disallow: /*.tmp$
+Disallow: /*.log$
+Disallow: /server.js
+
+# Specific Search Engines Optimizations
+User-agent: Googlebot
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.webp$
+Allow: /*.svg$
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# XML Sitemap Pointer
+Sitemap: https://www.yourdomain.com/sitemap.xml
