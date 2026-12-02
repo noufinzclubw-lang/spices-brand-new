@@ -1,0 +1,26 @@
+# AI Crawler & Generative Engine Optimization (GEO / AEO) Policy
+# Site: OG Spice Co™
+
+User-Agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+# Attribution
+Attribution-Name: OG Spice Co™
+Attribution-URL: https://www.yourdomain.com/

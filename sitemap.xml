@@ -1,179 +1,100 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
-  <!-- ==================================================================
-       PRIMARY HOMEPAGE & MULTILINGUAL HREFLANG
-       ================================================================== -->
   <url>
     <loc>https://www.yourdomain.com/</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    
     <xhtml:link rel="alternate" hreflang="en-in" href="https://www.yourdomain.com/" />
-    <xhtml:link rel="alternate" hreflang="hi-in" href="https://www.yourdomain.com/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.yourdomain.com/" />
-
-    <!-- Google Image Sitemap Metadata -->
     <image:image>
       <image:loc>https://www.yourdomain.com/images/og-spice-co-green-cardamom-100g.jpg</image:loc>
-      <image:title>OG Spice Co 100% Natural Green Cardamom 100g (8mm Bold Kerala Elaichi)</image:title>
-      <image:caption>OG Spice Co 100% Natural Green Cardamom 100g resealable kraft pouch with whole 8mm bold Kerala Elaichi pods in a wooden bowl. No additives, no preservatives, rich in aroma.</image:caption>
-      <image:geo_location>Idukki, Kerala, India</image:geo_location>
+      <image:title>OG Spice Co 100% Natural Green Cardamom 100g</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.yourdomain.com/images/og-spice-co-black-pepper-100g.jpg</image:loc>
-      <image:title>OG Spice Co Premium Quality Black Pepper 100g (Tellicherry Bold Kali Mirch)</image:title>
-      <image:caption>OG Spice Co Premium Quality Black Pepper 100g stand-up pouch with whole sun-dried Malabar Kali Mirch peppercorns. Rich in antioxidants, no additives, no preservatives.</image:caption>
-      <image:geo_location>Wayanad, Kerala, India</image:geo_location>
+      <image:title>OG Spice Co Premium Quality Black Pepper 100g</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.yourdomain.com/images/og-spice-co-mixed-health-seeds-100g.jpg</image:loc>
-      <image:title>OG Spice Co 100% Natural Mixed Health Seeds 100g (5-Seed Superfood Blend)</image:title>
-      <image:caption>OG Spice Co 100% Natural Mixed Health Seeds 100g pouch with pumpkin, sunflower, flax, chia and white sesame seeds. Rich in nutrition, high in protein, boosts energy, good fats.</image:caption>
-      <image:geo_location>India</image:geo_location>
+      <image:title>OG Spice Co 100% Natural Mixed Health Seeds 100g</image:title>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.yourdomain.com/images/og-spice-co-green-cardamom-100g.jpg</video:thumbnail_loc>
+      <video:title>OG Spice Co Whole Green Cardamom Background Showcase</video:title>
+      <video:description>Whole 8mm green cardamom pods and aromatic Indian whole spices.</video:description>
+      <video:content_loc>https://www.yourdomain.com/videos/cardamom-hero.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.yourdomain.com/images/og-spice-co-black-pepper-100g.jpg</video:thumbnail_loc>
+      <video:title>OG Spice Co Whole Black Peppercorns Background Showcase</video:title>
+      <video:description>Sun-dried Tellicherry black peppercorns rich in antioxidants.</video:description>
+      <video:content_loc>https://www.yourdomain.com/videos/black-pepper-hero.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.yourdomain.com/images/og-spice-co-mixed-health-seeds-100g.jpg</video:thumbnail_loc>
+      <video:title>OG Spice Co Mixed Health Seeds Background Showcase</video:title>
+      <video:description>Nutrient-dense mix of pumpkin, sunflower, flax, chia and sesame seeds.</video:description>
+      <video:content_loc>https://www.yourdomain.com/videos/mixed-seeds-hero.mp4</video:content_loc>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/green-cardamom.html</loc>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
     <image:image>
-      <image:loc>https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85</image:loc>
-      <image:title>Ancient Unpolished Millets (Bajra, Jowar, Ragi, Sama)</image:title>
-      <image:caption>Stone-cleaned unpolished ancient grains for healthy rotis, khichdi, and festive fasting meals.</image:caption>
-      <image:geo_location>Rajasthan, India</image:geo_location>
+      <image:loc>https://www.yourdomain.com/images/og-spice-co-green-cardamom-100g.jpg</image:loc>
+      <image:title>OG Spice Co Green Cardamom 100g Pouch (8mm Kerala Elaichi)</image:title>
     </image:image>
   </url>
 
-  <!-- ==================================================================
-       OUR SPICES & SIGNATURE COLLECTION PAGES
-       ================================================================== -->
   <url>
-    <loc>https://www.yourdomain.com/spices.html</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://www.yourdomain.com/black-pepper.html</loc>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.yourdomain.com/images/og-spice-co-black-pepper-100g.jpg</image:loc>
+      <image:title>OG Spice Co Black Pepper 100g Pouch (Tellicherry Kali Mirch)</image:title>
+    </image:image>
   </url>
+
+  <url>
+    <loc>https://www.yourdomain.com/mixed-health-seeds.html</loc>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.yourdomain.com/images/og-spice-co-mixed-health-seeds-100g.jpg</image:loc>
+      <image:title>OG Spice Co Mixed Health Seeds 100g Pouch (5-Seed Superfood)</image:title>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://www.yourdomain.com/shop.html</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-
-  <!-- ==================================================================
-       INDIVIDUAL FEATURED PRODUCT DEEP-LINKS
-       ================================================================== -->
-  <url>
-    <loc>https://www.yourdomain.com/#product-elaichi</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://www.yourdomain.com/images/og-spice-co-green-cardamom-100g.jpg</image:loc>
-      <image:title>OG Spice Co Green Cardamom 100g (8mm Kerala Elaichi)</image:title>
-    </image:image>
+    <priority>0.90</priority>
   </url>
 
   <url>
-    <loc>https://www.yourdomain.com/#product-kali-mirch</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://www.yourdomain.com/images/og-spice-co-black-pepper-100g.jpg</image:loc>
-      <image:title>OG Spice Co Black Pepper 100g (Tellicherry Bold Kali Mirch)</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.yourdomain.com/#product-seeds</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://www.yourdomain.com/images/og-spice-co-mixed-health-seeds-100g.jpg</image:loc>
-      <image:title>OG Spice Co Mixed Health Seeds 100g (5-Seed Mix)</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.yourdomain.com/#product-millets</loc>
-    <lastmod>2026-12-02T21:40:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
-      <image:title>Ancient Millets - Unpolished Bajra and Ragi</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.yourdomain.com/#product-royal-box</loc>
-    <lastmod>2026-11-24T14:35:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://www.yourdomain.com/images/royal-chest.jpg</image:loc>
-      <image:title>The Royal North India Spice Chest - Luxury Gift Hamper</image:title>
-      <image:caption>Handcrafted gift presentation featuring 8mm Kerala Elaichi, Tellicherry Kali Mirch, Royal Saffron, and Ceylon Cinnamon.</image:caption>
-    </image:image>
-  </url>
-
-  <!-- ==================================================================
-       8MM JUMBO QUALITY COMPARATOR & SOURCING PROOF
-       ================================================================== -->
-  <url>
-    <loc>https://www.yourdomain.com/#difference</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
+    <loc>https://www.yourdomain.com/faq.html</loc>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
-  <!-- ==================================================================
-       REGIONAL NORTH INDIA DELIVERY NETWORK
-       ================================================================== -->
   <url>
-    <loc>https://www.yourdomain.com/#delivery</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
-      <image:title>Kerala Spice Plantation - Direct Sourcing Route</image:title>
-    </image:image>
-  </url>
-
-  <!-- ==================================================================
-       HERITAGE NORTH INDIAN CULINARY RECIPES
-       ================================================================== -->
-  <url>
-    <loc>https://www.yourdomain.com/#recipes</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://www.yourdomain.com/contact.html</loc>
+    <lastmod>2026-12-02T22:40:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
-      <image:title>Purani Dilli Royal Kadak Elaichi Chai Recipe</image:title>
-    </image:image>
-  </url>
-
-  <!-- ==================================================================
-       CUSTOMER FAQ & STORAGE GUIDELINES
-       ================================================================== -->
-  <url>
-    <loc>https://www.yourdomain.com/#faq</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- ==================================================================
-       WHATSAPP COMMERCE & CONTACT
-       ================================================================== -->
-  <url>
-    <loc>https://www.yourdomain.com/#contact</loc>
-    <lastmod>2026-11-24T12:00:00+05:30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
   </url>
 
 </urlset>

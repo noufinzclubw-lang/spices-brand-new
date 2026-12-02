@@ -1,55 +1,46 @@
 # ==============================================================================
-# ROBOTS.TXT FOR ARYA & MALABAR HERITAGE SPICES
-# Domain: https://www.yourdomain.com/
-# Direct Sourcing from Kerala | Express Delivery across North India
+# ROBOTS.TXT FOR OG SPICE CO™ (SEO, AEO & GEO OPTIMIZED)
 # ==============================================================================
 
 User-agent: *
 Allow: /
-Allow: /styles.css
-Allow: /app.js
+Allow: /llms.txt
+Allow: /llms-full.txt
 Allow: /sitemap.xml
 Allow: /*.jpg$
-Allow: /*.jpeg$
-Allow: /*.png$
-Allow: /*.webp$
-Allow: /*.svg$
+Allow: /*.mp4$
 
-# Disallow shopping cart, checkout sessions, and internal parameters
 Disallow: /cart/
 Disallow: /checkout/
-Disallow: /account/
-Disallow: /admin/
-Disallow: /*?s=
-Disallow: /*?search=
-Disallow: /*?filter=
-Disallow: /*?sort=
-Disallow: /*?session_id=
-Disallow: /*?preview=
-
-# Prevent crawling of draft scripts or temp files
-Disallow: /*.bak$
-Disallow: /*.tmp$
-Disallow: /*.log$
 Disallow: /server.js
 
-# Specific Search Engines Optimizations
+# Search Engines
 User-agent: Googlebot
 Allow: /
-Disallow: /cart/
-Disallow: /checkout/
 
 User-agent: Googlebot-Image
 Allow: /
-Allow: /*.jpg$
-Allow: /*.jpeg$
-Allow: /*.png$
-Allow: /*.webp$
-Allow: /*.svg$
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 1
 
-# XML Sitemap Pointer
+# Answer & Generative AI Engines (AEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://www.yourdomain.com/sitemap.xml

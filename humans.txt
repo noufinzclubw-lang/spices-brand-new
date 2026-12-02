@@ -1,0 +1,10 @@
+/* TEAM */
+Brand: OG Spice Co™
+Tagline: Pure • Natural • Premium
+Contact: hello@yourdomain.com
+WhatsApp: +91 98765 43210
+Location: India
+
+/* SITE */
+Standards: HTML5, CSS3, Vanilla JS, Schema.org JSON-LD, OpenGraph, llms.txt (AEO/GEO)
+Products: Green Cardamom 100g, Black Pepper 100g, Mixed Health Seeds 100g

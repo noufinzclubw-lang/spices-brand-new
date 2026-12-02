@@ -1,0 +1,17 @@
+{
+  "name": "OG Spice Co™ | Pure, Natural & Premium Spices",
+  "short_name": "OG Spice Co",
+  "description": "100% natural Green Cardamom 100g, Tellicherry Black Pepper 100g, and Mixed Health Seeds 100g with zero additives or preservatives.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#fbfcfb",
+  "theme_color": "#042f24",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "images/og-spice-co-green-cardamom-100g.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
