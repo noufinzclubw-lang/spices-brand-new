@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Our Story & Terroir | Idukki Origins</title>
   <meta name="description" content="The story behind our farm-direct Kerala spices: high altitude terroir, traditional wood-curing and pure farmgate sourcing.">
-  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="OG Spice Co, Green Cardamom 8mm, Kerala Elaichi, Tellicherry Black Pepper, Kali Mirch 100g, Mixed Health Seeds, Pumpkin Chia Flax Sunflower Sesame Seeds, Unpolished Millets, Farm Direct Kerala Spices India">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.yourdomain.com/story.html">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Idukki Origins | Farm-Direct Kerala Spices">
+  <meta property="og:site_name" content="OG Spice Co™ | Idukki Origins Farm-Direct Kerala Spices">
   <meta property="og:title" content="Our Story & Terroir | Idukki Origins">
   <meta property="og:description" content="The story behind our farm-direct Kerala spices: high altitude terroir, traditional wood-curing and pure farmgate sourcing.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="images/og-spice-co-green-cardamom-100g.jpg">
 
   <!-- Fonts: Satoshi & Inter -->
   <link rel="preconnect" href="https://api.fontshare.com">
@@ -120,13 +121,18 @@
   .idukki-product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-xl); border-color: rgba(16, 185, 129, 0.4); }
   .product-image-stage { position: relative; height: 240px; background-color: var(--stone-100); overflow: hidden; display: flex; align-items: center; justify-content: center; }
   .product-image-stage img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .product-image-stage.pouch-stage { height: 300px; padding: 12px; background: radial-gradient(circle at 50% 45%, #ffffff 0%, #eef3ee 100%); border-bottom: 1px solid var(--line); }
+  .product-image-stage.pouch-stage img { object-fit: contain; filter: drop-shadow(0 10px 18px rgba(4, 47, 36, 0.14)); }
   .idukki-product-card:hover .product-image-stage img { transform: scale(1.06); }
-  .card-top-tag { position: absolute; top: 14px; left: 14px; background-color: var(--emerald-600); color: #ffffff; font-size: 10px; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 10px; border-radius: var(--radius-full); box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
+  .card-top-tag { position: absolute; top: 14px; left: 14px; z-index: 2; background-color: var(--emerald-600); color: #ffffff; font-size: 10px; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 10px; border-radius: var(--radius-full); box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
   .card-top-tag.amber { background-color: var(--amber-500); color: var(--amber-950); }
   .product-card-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
   .product-card-category { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: var(--emerald-600); margin-bottom: 4px; }
   .product-card-title { font-size: 17px; font-weight: 800; color: var(--gray-900); line-height: 1.35; margin-bottom: 8px; }
+  .product-card-desc { font-size: 13px; color: var(--gray-700); line-height: 1.55; margin-bottom: 10px; }
   .product-card-origin { font-size: 12px; color: var(--gray-500); display: flex; align-items: center; gap: 4px; margin-bottom: 14px; }
+  .seo-keywords-wrap { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+  .seo-kw-pill { font-size: 10px; font-weight: 700; color: var(--emerald-800); background: var(--emerald-50); border: 1px solid #ccebd8; padding: 3px 8px; border-radius: var(--radius-full); letter-spacing: 0.2px; }
   .weight-select-row { display: flex; gap: 6px; margin-bottom: 16px; }
   .weight-pill { flex: 1; text-align: center; font-size: 11px; font-weight: 700; padding: 6px 0; border-radius: var(--radius-sm); border: 1px solid var(--line); background: #ffffff; color: var(--gray-700); transition: all 0.2s ease; }
   .weight-pill:hover, .weight-pill.selected { background-color: var(--emerald-50); border-color: var(--emerald-600); color: var(--emerald-800); }
@@ -449,10 +455,10 @@
 
   function quickAdd(prodKey, weight, price) {
     const names = {
-      elaichi: 'Kerala 8mm Green Elaichi',
-      pepper: 'Tellicherry Bold Kali Mirch',
+      elaichi: 'OG Spice Co™ Green Cardamom (8mm Kerala Elaichi)',
+      pepper: 'OG Spice Co™ Black Pepper (Tellicherry Kali Mirch)',
       millets: 'Ancient Millets (Bajra, Ragi, Sama)',
-      seeds: 'Daily 5-in-1 Super Seeds Mix',
+      seeds: 'OG Spice Co™ Mixed Health Seeds (5-Seed Blend)',
       bundle: 'Royal North India Spice Chest'
     };
     const name = names[prodKey] || prodKey;
